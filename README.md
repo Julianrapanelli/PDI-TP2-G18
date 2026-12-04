@@ -120,7 +120,7 @@ python ejecutar.py --sin-ventanas
 
 ### Cómo funciona
 
-Algoritmo de Candela Stefano. La patente se busca **por sus caracteres**: blobs claros sobre la banda negra, con proporción de carácter y alineados.
+La patente se busca **por sus caracteres**: blobs claros sobre la banda negra, con proporción de carácter y alineados.
 
 **A. Detección de la patente.** Un umbral adaptativo deja los blobs claros. Se quedan los que tienen forma de carácter (alto/ancho entre 1,3 y 4) y se agrupan los de altura parecida, cercanos y alineados. Se elige el grupo con más caracteres y mayor contraste: es la semilla que ubica la patente. La caja final de la patente es la unión de los caracteres del punto B más un margen.
 
@@ -151,7 +151,6 @@ Etapas para una imagen (img05):
 | img11 | GMO 569 | 6 |
 | img12 | BQX 387 | 6 |
 
-(La patente se leyó a ojo como referencia; el TP pide segmentar los caracteres, no reconocerlos).
 
 ## Integrantes
 
