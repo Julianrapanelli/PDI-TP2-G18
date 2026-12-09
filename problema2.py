@@ -2,7 +2,7 @@
 =====================================================================================
  Procesamiento de Imagenes I - TP N2 - Problema 2
  Deteccion de patentes y segmentacion de caracteres
- Algoritmo: Candela Stefano
+
 -------------------------------------------------------------------------------------
  Observacion clave: en estas patentes los caracteres son BLANCOS sobre una banda NEGRA.
  Por eso se binariza buscando regiones CLARAS (THRESH_BINARY, no THRESH_BINARY_INV).
